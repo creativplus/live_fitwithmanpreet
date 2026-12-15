@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renew Your Coaching Plan | Coach Manpreet Ultimate Fitness</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="./fit-with-manpreet-favicon.png">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1415678120140779');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1415678120140779&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        /* -----------------------------------------------------------
+           ROOT & RESET
+        ----------------------------------------------------------- */
+        :root {
+            --bg-color: #05070a;
+            --text-main: #ffffff;
+            --text-muted: #b3b3b3;
+            --accent: #00FF6A;
+            --accent-dark: #00cc55;
+            --accent-glow: rgba(0, 255, 106, 0.5);
+            --gold: #FFD166;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; -webkit-tap-highlight-color: transparent; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+
+        /* Sleek 3px Indian Tricolor Top Accent Bar */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 3px;
+            background: linear-gradient(90deg, #FF9933 0%, #FFFFFF 50%, #138808 100%);
+            z-index: 9999;
+            box-shadow: 0 0 12px rgba(255, 153, 51, 0.35);
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+            background-size: 26px 26px;
+            background-attachment: fixed;
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.5;
+            width: 100%;
+            position: relative;
+        }
+
+        /* Breathing Tricolor Aurora Background */
+        body::after {
+            content: "";
+            position: fixed;
+            inset: -15%;
+            z-index: 0;
+            pointer-events: none;
+            background:
+                radial-gradient(circle at 18% 18%, rgba(255, 153, 51, 0.22) 0%, transparent 42%),
+                radial-gradient(circle at 82% 45%, rgba(255, 255, 255, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(10, 28, 70, 0.25) 0%, transparent 55%),
+                radial-gradient(circle at 22% 85%, rgba(19, 136, 8, 0.24) 0%, transparent 46%),
+                radial-gradient(circle at 85% 88%, rgba(0, 255, 106, 0.10) 0%, transparent 38%);
+            animation: auroraFloat 16s ease-in-out infinite alternate;
+        }
+
+        @keyframes auroraFloat {
+            0%   { transform: translate3d(0, 0, 0) scale(1); }
+            50%  { transform: translate3d(1.5%, -1.5%, 0) scale(1.04); }
+            100% { transform: translate3d(-1.5%, 1.5%, 0) scale(1.02); }
+        }
+
+        /* Floating Particles Canvas */
+        #particles-js {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 1; opacity: 0.3; pointer-events: none;
+        }
+
+        /* -----------------------------------------------------------
+           GLOBAL UTILITIES
+        ----------------------------------------------------------- */
+        .container { width: 92%; max-width: 1180px; margin: 0 auto; }
+        .text-center { text-align: center; }
+        .text-accent { color: var(--accent); }
+        .text-white { color: #fff; }
+        .text-muted { color: var(--text-muted); }
+        .text-bold { font-weight: 800; }
+        .uppercase { text-transform: uppercase; }
+        
+        section {
+            padding: 44px 0;
+            position: relative;
+            z-index: 2;
+            background: transparent;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            overflow: hidden;
+        }
+
+        h2 { font-size: clamp(1.35rem, 5.5vw, 2.2rem); line-height: 1.2; }
+
+        /* Scroll Reveal Animations */
+        .reveal { 
+            opacity: 0; 
+            transform: translateY(25px); 
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .delay-100 { transition-delay: 0.1s; }
+        .delay-200 { transition-delay: 0.2s; }
+
+        .point-item.highlight { animation: softPulse 1.6s infinite; }
+        @keyframes softPulse {
+            0% { box-shadow: 0 0 0 rgba(0,255,106,0); }
+            50% { box-shadow: 0 0 16px rgba(0,255,106,0.45); }
+            100% { box-shadow: 0 0 0 rgba(0,255,106,0); }
+        }
+
+        /* Glass Card Base */
+        .glass-card {
+            background: rgba(12, 15, 20, 0.74);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        }
+
+        /* -----------------------------------------------------------
+           BUTTONS & CTA
+        ----------------------------------------------------------- */
+        .btn-primary {
+            background: var(--accent);
+            color: #000;
+            font-weight: 800;
+            padding: 16px 24px;
+            width: 100%;
+            border-radius: 50px;
+            font-size: 1rem;
+            text-transform: uppercase;
+            text-decoration: none;
+            display: block;
+            box-shadow: 0 0 22px var(--accent-glow);
+            text-align: center;
+            border: none; cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn-primary:hover { transform: scale(1.02); box-shadow: 0 0 30px var(--accent-glow); }
+        .btn-primary:active { transform: scale(0.98); }
+
+        .btn-secondary {
+            background: transparent;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 14px 24px;
+            width: 100%;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            display: block;
+            font-size: 0.95rem;
+            text-align: center;
+            margin-top: 12px;
+            transition: background 0.3s;
+        }
+        .btn-secondary:hover { background: rgba(0, 255, 106, 0.1); }
+
+        .cta-info { margin-top: 12px; text-align: center; }
+        .cta-guarantee {
+            color: #fff; font-size: 0.72rem; font-weight: 600;
+            display: block; letter-spacing: 0.3px; opacity: 0.95; margin-bottom: 4px;
+        }
+        .cta-guarantee i { color: var(--accent); margin-right: 4px; }
+        .cta-seats { font-size: 0.7rem; color: #999; display: block; }
+        .section-cta { margin-top: 26px; text-align: center; }
+
+        /* -----------------------------------------------------------
+           HERO SECTION (NO VSL — FAST MOBILE-FIRST)
+        ----------------------------------------------------------- */
+        #hero { padding-top: 34px; padding-bottom: 36px; }
+        .hero-content { position: relative; z-index: 3; text-align: center; }
+
+        .hero-badge {
+            background: rgba(0, 255, 106, 0.08);
+            border: 1px solid var(--accent);
+            padding: 5px 14px;
+            border-radius: 50px;
+            font-size: 0.68rem;
+            color: var(--accent);
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 12px;
+            backdrop-filter: blur(6px);
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .hero-headline {
+            font-size: clamp(1.55rem, 6.6vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 12px;
+            color: #fff;
+            letter-spacing: -0.4px;
+            max-width: 820px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero-headline span { color: var(--accent); text-shadow: 0 0 30px rgba(0, 255, 106, 0.3); }
+
+        .hero-sub {
+            font-size: 0.9rem; color: #ccc; margin-bottom: 20px;
+            line-height: 1.5; max-width: 580px; margin-left: auto; margin-right: auto;
+        }
+
+        /* Single-line 3-pill strip on phones */
+        .hero-points {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 24px;
+            width: 100%;
+        }
+        .point-item {
+            background: rgba(15, 18, 24, 0.85);
+            border: 1px solid #333;
+            border-radius: 50px;
+            padding: 6px 9px;
+            color: #fff;
+            font-weight: 600;
+            white-space: nowrap;
+            font-size: clamp(0.58rem, 2.5vw, 0.86rem);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 1;
+        }
+        .point-item i { color: var(--accent); margin-right: 4px; font-size: 0.9em; }
+
+        .trust-badges {
+            margin-top: 16px; font-size: 0.72rem; color: #888;
+            display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;
+        }
+
+        /* -----------------------------------------------------------
+           WHY RENEW CARDS
+        ----------------------------------------------------------- */
+        .pain-grid { display: grid; gap: 12px; margin-top: 24px; }
+        .pain-card {
+            padding: 20px;
+            border-radius: 14px;
+            border-left: 3px solid var(--accent);
+            transition: transform 0.3s;
+        }
+        .pain-card:hover { transform: translateY(-3px); }
+        .pain-card h3 { color: #fff; font-size: 1.05rem; margin-bottom: 6px; }
+        .pain-card h3 i { color: var(--accent); margin-right: 8px; }
+        .pain-card p { font-size: 0.86rem; color: #b0b0b0; }
+
+        /* -----------------------------------------------------------
+           VIDEO TESTIMONIAL MARQUEES
+        ----------------------------------------------------------- */
+        .scroller-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            mask: linear-gradient(90deg, transparent, white 5%, white 95%, transparent);
+            -webkit-mask: linear-gradient(90deg, transparent, white 5%, white 95%, transparent);
+            cursor: grab;
+        }
+        .scroller-wrapper::-webkit-scrollbar { display: none; }
+        .scroller-track { display: flex; gap: 12px; padding: 10px 15px; width: max-content; }
+
+        .swipe-hint {
+            color: #888; font-size: 0.78rem;
+            animation: bounce-x 1.5s infinite;
+            display: block; margin-bottom: 8px; text-align: center;
+        }
+        @keyframes bounce-x { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+
+        .testimonial-vid {
+            flex-shrink: 0;
+            width: 235px; height: 420px;
+            background: #111; border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            overflow: hidden; position: relative;
+            transition: transform 0.3s;
+        }
+        .testimonial-vid:hover { transform: scale(1.02); z-index: 5; }
+        .video-container { width: 100%; height: 100%; position: relative; }
+        .testimonial-vid video {
+            width: 100%; height: 100%; object-fit: cover;
+            border-radius: 14px; background: #000; pointer-events: none;
+        }
+        .vid-btn {
+            position: absolute; bottom: 10px; right: 10px;
+            background: rgba(0, 0, 0, 0.72); color: #fff;
+            border: 1px solid var(--accent); border-radius: 50%;
+            width: 34px; height: 34px;
+            display: flex; align-items: center; justify-content: center;
+            cursor: pointer; z-index: 2; font-size: 0.8rem;
+        }
+
+        /* -----------------------------------------------------------
+           COACH SECTION & INCLUDED BENEFITS
+        ----------------------------------------------------------- */
+        .coach-container { display: flex; flex-direction: column; gap: 18px; align-items: center; }
+        .coach-img { width: 100%; max-width: 280px; border-radius: 16px; border: 1.5px solid var(--accent); }
+        .credential-badge {
+            background: rgba(255, 255, 255, 0.06); color: #fff;
+            padding: 5px 11px; border-radius: 50px; font-size: 0.72rem;
+            border: 1px solid rgba(255, 255, 255, 0.12); margin: 3px; display: inline-block;
+        }
+
+        #solution, #pricing {
+            background: radial-gradient(circle at center, rgba(19, 136, 8, 0.12) 0%, transparent 72%) !important;
+        }
+        .solution-box {
+            border: 1px solid rgba(0, 255, 106, 0.35);
+            padding: 26px 18px; border-radius: 16px; margin-top: 18px;
+            max-width: 720px; margin-left: auto; margin-right: auto;
+        }
+        .check-list li {
+            list-style: none; margin-bottom: 10px;
+            display: flex; align-items: flex-start;
+            font-size: 0.9rem; text-align: left; color: #e6e6e6;
+        }
+        .check-list i { color: var(--accent); margin-right: 10px; margin-top: 4px; flex-shrink: 0; }
+
+        /* -----------------------------------------------------------
+           "YOUR NEXT 6 MONTHS" PROGRESSION TIMELINE
+        ----------------------------------------------------------- */
+        .roadmap-wrapper {
+            margin: 10px auto 38px auto;
+            max-width: 1060px;
+            padding: 24px 18px;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 106, 0.25);
+        }
+        .roadmap-header { text-align: center; margin-bottom: 22px; }
+        .roadmap-eyebrow {
+            display: inline-block;
+            font-size: 0.68rem; font-weight: 800; letter-spacing: 1px;
+            text-transform: uppercase; color: var(--accent);
+            background: rgba(0, 255, 106, 0.1);
+            border: 1px solid rgba(0, 255, 106, 0.3);
+            padding: 4px 12px; border-radius: 50px; margin-bottom: 8px;
+        }
+        .roadmap-header h3 { font-size: clamp(1.15rem, 4.5vw, 1.65rem); font-weight: 900; color: #fff; }
+        .roadmap-header p { font-size: 0.82rem; color: #b0b0b0; margin-top: 4px; }
+
+        .roadmap-steps { display: grid; grid-template-columns: 1fr; gap: 16px; position: relative; }
+        .roadmap-step {
+            position: relative;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 14px; padding: 18px 16px;
+            display: flex; align-items: flex-start; gap: 14px;
+        }
+        .step-badge {
+            width: 38px; height: 38px; border-radius: 50%;
+            background: rgba(0, 255, 106, 0.14);
+            border: 1.5px solid var(--accent); color: var(--accent);
+            font-weight: 900; font-size: 0.85rem;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0; box-shadow: 0 0 14px rgba(0, 255, 106, 0.25);
+        }
+        .step-phase {
+            font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
+            letter-spacing: 0.8px; color: var(--accent); margin-bottom: 3px;
+        }
+        .roadmap-step h4 { font-size: 0.96rem; font-weight: 800; color: #fff; margin-bottom: 4px; }
+        .roadmap-step p { font-size: 0.81rem; color: #b8b8b8; line-height: 1.45; }
+
+        /* -----------------------------------------------------------
+           MULTI-PACKAGE RENEWAL PRICING CARDS
+        ----------------------------------------------------------- */
+        .plans-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            margin-top: 24px;
+            align-items: stretch;
+        }
+
+        .plan-card {
+            position: relative;
+            border-radius: 22px;
+            padding: 30px 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+        .plan-card:hover { transform: translateY(-4px); }
+
+        .plan-card.popular {
+            background: linear-gradient(180deg, rgba(0, 255, 106, 0.11) 0%, rgba(12, 15, 20, 0.88) 42%);
+            border: 1.5px solid var(--accent);
+            box-shadow: 0 18px 50px rgba(0, 255, 106, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+        }
+
+        .plan-card.vip {
+            background: linear-gradient(180deg, rgba(255, 209, 102, 0.09) 0%, rgba(12, 15, 20, 0.86) 42%);
+            border: 1.5px solid rgba(255, 209, 102, 0.5);
+        }
+
+        .plan-ribbon {
+            position: absolute;
+            top: -13px; left: 50%; transform: translateX(-50%);
+            background: var(--accent); color: #000;
+            font-size: 0.7rem; font-weight: 900;
+            padding: 5px 16px; border-radius: 50px;
+            letter-spacing: 0.8px; text-transform: uppercase;
+            white-space: nowrap; box-shadow: 0 0 18px var(--accent-glow);
+        }
+        .plan-card.vip .plan-ribbon {
+            background: var(--gold);
+            box-shadow: 0 0 18px rgba(255, 209, 102, 0.4);
+        }
+
+        .plan-header {
+            text-align: center;
+            padding-bottom: 18px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .plan-duration {
+            font-size: 0.74rem; font-weight: 700; color: var(--accent);
+            letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 6px;
+        }
+        .plan-card.vip .plan-duration { color: var(--gold); }
+
+        .plan-name { font-size: 1.45rem; font-weight: 900; color: #fff; margin-bottom: 12px; }
+
+        .price-row { display: flex; align-items: baseline; justify-content: center; gap: 8px; }
+        .price-old { font-size: 1rem; color: #666; text-decoration: line-through; font-weight: 600; }
+        .price-current { font-size: 2.65rem; font-weight: 900; color: #fff; line-height: 1; }
+        .price-breakdown { margin-top: 8px; font-size: 0.82rem; color: #bbb; }
+
+        .save-pill {
+            display: inline-block; margin-top: 10px;
+            background: rgba(0, 255, 106, 0.12); color: var(--accent);
+            border: 1px solid rgba(0, 255, 106, 0.3);
+            padding: 4px 12px; border-radius: 50px;
+            font-size: 0.72rem; font-weight: 700;
+        }
+        .plan-card.vip .save-pill {
+            background: rgba(255, 209, 102, 0.12); color: var(--gold);
+            border-color: rgba(255, 209, 102, 0.35);
+        }
+
+        /* Notification-style Daily Spend Callout */
+        .daily-spend-note {
+            margin-top: 12px; padding: 8px 12px; border-radius: 10px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            display: flex; align-items: center; justify-content: center;
+            gap: 8px; font-size: 0.74rem; color: #d8d8d8; line-height: 1.35; text-align: left;
+        }
+        .daily-spend-note .notif-dot {
+            width: 7px; height: 7px; border-radius: 50%;
+            background: var(--accent); box-shadow: 0 0 8px var(--accent); flex-shrink: 0;
+        }
+        .daily-spend-note strong { color: var(--accent); font-weight: 800; }
+
+        .plan-card.vip .daily-spend-note {
+            background: rgba(255, 209, 102, 0.06);
+            border-color: rgba(255, 209, 102, 0.25);
+        }
+        .plan-card.vip .daily-spend-note .notif-dot { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+        .plan-card.vip .daily-spend-note strong { color: var(--gold); }
+
+        .plan-features {
+            list-style: none; margin: 20px 0 24px 0;
+            display: flex; flex-direction: column; gap: 10px;
+        }
+        .plan-features li {
+            display: flex; align-items: flex-start; gap: 10px;
+            font-size: 0.86rem; color: #e2e2e2; text-align: left;
+        }
+        .plan-features i { color: var(--accent); margin-top: 3px; flex-shrink: 0; }
+        .plan-card.vip .plan-features i { color: var(--gold); }
+
+        .btn-plan {
+            display: block; width: 100%; text-align: center; text-decoration: none;
+            padding: 15px 18px; border-radius: 50px;
+            font-weight: 800; font-size: 0.95rem; text-transform: uppercase;
+            transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+        }
+        .btn-plan.primary { background: var(--accent); color: #000; box-shadow: 0 0 22px var(--accent-glow); }
+        .btn-plan.primary:hover { transform: scale(1.02); }
+        .btn-plan.outline {
+            background: rgba(255, 255, 255, 0.05); color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+        }
+        .btn-plan.outline:hover { background: var(--accent); color: #000; border-color: var(--accent); }
+        .btn-plan.gold { background: var(--gold); color: #000; box-shadow: 0 0 20px rgba(255, 209, 102, 0.35); }
+        .btn-plan.gold:hover { transform: scale(1.02); }
+
+        /* UPI & PAYMENT TRUST STRIP */
+        .upi-trust-strip {
+            margin-top: 12px; padding-top: 10px;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            display: flex; flex-direction: column; align-items: center; gap: 6px;
+        }
+        .upi-icons-row {
+            display: flex; align-items: center; justify-content: center;
+            flex-wrap: nowrap; gap: 5px; width: 100%;
+        }
+        .pay-pill {
+            display: inline-flex; align-items: center; gap: 4px;
+            padding: 4px 7px; border-radius: 6px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            font-size: 0.65rem; font-weight: 700; color: #e5e5e5; white-space: nowrap;
+        }
+        .pay-pill svg { width: 13px; height: 13px; flex-shrink: 0; }
+        .checkout-note { text-align: center; font-size: 0.68rem; color: #888; }
+
+        /* SUBTLE 1-MONTH FALLBACK BAR */
+        .monthly-fallback {
+            margin: 26px auto 0 auto; max-width: 820px;
+            padding: 15px 20px; border-radius: 14px;
+            display: flex; flex-direction: column; align-items: center;
+            justify-content: space-between; gap: 12px; text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .monthly-fallback-text { font-size: 0.83rem; color: #c8c8c8; line-height: 1.45; }
+        .monthly-fallback-text strong { color: #fff; }
+        .btn-monthly-link {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 10px 18px; border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.24);
+            background: rgba(255, 255, 255, 0.05);
+            color: #fff; font-size: 0.8rem; font-weight: 700;
+            text-decoration: none; white-space: nowrap; transition: all 0.25s ease;
+        }
+        .btn-monthly-link:hover {
+            border-color: var(--accent); color: var(--accent); background: rgba(0, 255, 106, 0.08);
+        }
+
+        /* -----------------------------------------------------------
+           WHATSAPP COMMUNITY SCREENSHOTS (MASONRY GRID)
+        ----------------------------------------------------------- */
+        .masonry {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 22px;
+        }
+        .masonry-item {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: rgba(12, 15, 20, 0.6);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+        .masonry-item:hover {
+            transform: translateY(-3px);
+            border-color: rgba(0, 255, 106, 0.45);
+        }
+        .masonry-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* -----------------------------------------------------------
+           FAQ ACCORDION
+        ----------------------------------------------------------- */
+        .faq-list {
+            max-width: 780px; margin: 24px auto 0 auto;
+            display: flex; flex-direction: column; gap: 12px;
+        }
+        .faq-item { border-radius: 12px; overflow: hidden; transition: border-color 0.3s; }
+        .faq-item.active { border-color: var(--accent); }
+        .faq-question {
+            width: 100%; background: transparent; border: none; color: #fff;
+            padding: 17px 16px; font-size: 0.9rem; font-weight: 700;
+            text-align: left; display: flex; justify-content: space-between;
+            align-items: center; gap: 12px; cursor: pointer;
+        }
+        .faq-question i { color: var(--accent); font-size: 0.85rem; flex-shrink: 0; transition: transform 0.3s; }
+        .faq-item.active .faq-question i { transform: rotate(180deg); }
+        .faq-answer {
+            max-height: 0; overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+            padding: 0 16px;
+        }
+        .faq-item.active .faq-answer { max-height: 240px; padding: 0 16px 16px 16px; }
+        .faq-answer p { color: #b3b3b3; font-size: 0.85rem; line-height: 1.55; }
+        .faq-answer a { color: var(--accent); text-decoration: underline; }
+
+        /* -----------------------------------------------------------
+           LUXURY TRICOLOR FOOTER & CLEAN STICKY CTA
+        ----------------------------------------------------------- */
+        footer {
+            position: relative; z-index: 2;
+            background:
+                radial-gradient(circle at 50% 100%, rgba(19, 136, 8, 0.18) 0%, transparent 60%),
+                radial-gradient(circle at 15% 0%, rgba(255, 153, 51, 0.12) 0%, transparent 50%),
+                rgba(6, 8, 12, 0.88);
+            backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            padding: 48px 0 115px 0; text-align: center;
+        }
+        footer::before {
+            content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 2px;
+            background: linear-gradient(90deg, transparent 0%, rgba(255, 153, 51, 0.8) 25%, rgba(255, 255, 255, 0.7) 50%, rgba(19, 136, 8, 0.85) 75%, transparent 100%);
+        }
+        .footer-disclaimer {
+            margin: 14px auto 0 auto; font-size: 0.7rem; color: #777;
+            max-width: 780px; line-height: 1.6;
+        }
+        .footer-meta-note {
+            margin: 10px auto 0 auto; font-size: 0.68rem; color: #555;
+            max-width: 780px; line-height: 1.5;
+        }
+        .footer-links {
+            margin-top: 22px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;
+        }
+        .footer-links a {
+            color: #ccc; background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 6px 14px; border-radius: 50px;
+            font-size: 0.74rem; text-decoration: none; transition: all 0.25s;
+        }
+        .footer-links a:hover { color: #000; background: var(--accent); border-color: var(--accent); }
+        .footer-contact {
+            margin-top: 18px; display: inline-block; padding: 8px 18px;
+            border-radius: 50px; background: rgba(0, 255, 106, 0.06);
+            border: 1px solid rgba(0, 255, 106, 0.2); font-size: 0.78rem; color: #ddd;
+        }
+        .footer-contact a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+        /* Clean Sticky CTA */
+        .sticky-cta {
+            position: fixed; bottom: 14px; left: 4%; width: 92%; z-index: 999;
+            display: none; flex-direction: column; align-items: center; justify-content: center;
+            text-align: center; background: transparent; box-shadow: none;
+        }
+        .sticky-cta .btn-primary { margin: 0 auto; padding: 14px 24px; font-size: 0.96rem; box-shadow: none; }
+        .sticky-cta .cta-info { margin-top: 4px; }
+
+        /* -----------------------------------------------------------
+           DESKTOP / TABLET BREAKPOINT
+        ----------------------------------------------------------- */
+        @media (min-width: 820px) {
+            section { padding: 56px 0; }
+            #hero { padding-top: 64px; padding-bottom: 54px; }
+            .hero-points { gap: 14px; }
+            .point-item { font-size: 0.9rem; padding: 9px 20px; }
+            .btn-primary, .btn-secondary { width: auto; padding: 17px 52px; display: inline-block; margin: 0 8px; }
+            .pain-grid { grid-template-columns: repeat(3, 1fr); }
+            .testimonial-vid { width: 280px; height: 500px; }
+            .masonry { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+            .roadmap-wrapper { padding: 30px 28px; }
+            .roadmap-steps { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+            .roadmap-step { flex-direction: column; text-align: left; }
+            .roadmap-step:not(:last-child)::after {
+                content: "";
+                position: absolute; top: 36px; right: -14px;
+                width: 14px; height: 2px;
+                background: linear-gradient(90deg, var(--accent), rgba(0, 255, 106, 0.25));
+            }
+
+            .plans-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: center; }
+            .plan-card.popular { padding: 40px 22px; transform: scale(1.03); z-index: 3; }
+            .plan-card.popular:hover { transform: scale(1.03) translateY(-4px); }
+            .monthly-fallback { flex-direction: row; text-align: left; padding: 16px 26px; }
+            .sticky-cta { width: 380px; left: 50%; transform: translateX(-50%); }
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="particles-js"></canvas>
+
+    <!-- 1. HERO SECTION (NO VSL) -->
+    <section id="hero">
+        <div class="container hero-content">
+            <span class="hero-badge reveal"><i class="fas fa-crown"></i> Existing Member Renewal</span>
+            <h1 class="hero-headline uppercase text-bold reveal delay-100">KEEP YOUR FITNESS <br><span>MOMENTUM GOING</span></h1>
+            
+            <p class="hero-sub reveal delay-200">Lock in multi-month member pricing, upgrade your Indian meal &amp; workout progression, and stay consistent with Coach Manpreet.</p>
+            
+            <div class="hero-points reveal delay-200">
+                <div class="point-item"><i class="fas fa-tag"></i>Member Rates</div>
+                <div class="point-item highlight" style="border-color: var(--accent); color: var(--accent);"><i class="fas fa-bolt"></i>Zero-Gap Renewal</div>
+                <div class="point-item"><i class="fas fa-headset"></i>Priority Support</div>
+            </div>
+            
+            <div class="reveal delay-200">
+                <a href="#pricing" class="btn-primary">Choose Renewal Plan</a>
+                
+                <div class="cta-info">
+                    <span class="cta-guarantee"><i class="fas fa-calendar-check"></i> New validity starts automatically after your current plan ends</span>
+                    <span class="cta-seats">Quarterly • Half-Yearly • Yearly Member Packages</span>
+                </div>
+
+                <a href="#roadmap" class="btn-secondary">See Your Next 6 Months <i class="fas fa-arrow-down"></i></a>
+            </div>
+            <div class="trust-badges reveal delay-200">
+                <span><i class="fas fa-lock"></i> Instant UPI &amp; Card Checkout</span>
+                <span><i class="fas fa-sync-alt"></i> Zero-Gap Continuity</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. WHY KEEP GOING -->
+    <section id="why-continue">
+        <div class="container">
+            <h2 class="text-center text-bold uppercase reveal">Why Month 1 Is <span class="text-accent">Just The Start</span></h2>
+            <div class="pain-grid">
+                <div class="pain-card glass-card reveal delay-100">
+                    <h3><i class="fas fa-chart-line"></i> Avoid Plateaus</h3>
+                    <p>Your body adapts after the first few weeks. Continuing lets us progressively upgrade your workouts and meal balance.</p>
+                </div>
+                <div class="pain-card glass-card reveal delay-200">
+                    <h3><i class="fas fa-fire"></i> Protect Your Habits</h3>
+                    <p>Stopping early makes it easy to slip back into irregular eating and skipped sessions during busy work weeks.</p>
+                </div>
+                <div class="pain-card glass-card reveal delay-200">
+                    <h3><i class="fas fa-wallet"></i> Save More Monthly</h3>
+                    <p>Multi-month renewal packages lower your monthly coaching cost and lock in your rate against future fee hikes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. VIDEO TESTIMONIALS SLIDER 1 -->
+    <section id="quick-reviews">
+        <div class="container">
+            <h2 class="text-center text-bold uppercase reveal">Long-Term <span class="text-accent">Member Stories</span></h2>
+            <p class="swipe-hint reveal delay-100">Swipe <i class="fas fa-arrow-right"></i></p>
+            
+            <div class="scroller-wrapper reveal delay-200" id="topVideoWrapper">
+                <div class="scroller-track" id="topVideoTrack"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. COACH MANPREET MESSAGE -->
+    <section id="about-coach">
+        <div class="container">
+            <div class="coach-container reveal">
+                <img src="profile.png" alt="Coach Manpreet" class="coach-img" loading="lazy">
+                <div class="coach-bio text-center">
+                    <h2 class="text-accent uppercase text-bold">A Note From Coach Manpreet</h2>
+                    <p class="text-muted" style="font-size: 0.88rem; margin-top: 10px; max-width: 660px;">
+                        The first month builds your foundation—learning the routine, cleaning up daily meals, and showing up consistently.<br><br>
+                        Months 2 to 12 are where fitness becomes a <strong>permanent lifestyle</strong>. When you renew on a longer plan, we map out progressive training phases, seasonal Indian meal rotations, and travel adjustments so your routine sticks for life.
+                    </p>
+                    <div style="margin-top: 14px;">
+                        <span class="credential-badge">✅ Fitness &amp; Meal Planning Coach</span>
+                        <span class="credential-badge">✅ Strength Coach</span>
+                        <span class="credential-badge">✅ 5+ Yrs Exp</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. WHAT UNLOCKS ON RENEWAL -->
+    <section id="solution">
+        <div class="container text-center">
+            <h2 class="text-bold uppercase reveal">Included In Every <span class="text-accent">Renewal Plan</span></h2>
+            <p class="text-muted reveal delay-100" style="font-size: 0.9rem;">Zero re-onboarding needed — pick up right where you left off</p>
+            <div class="solution-box glass-card reveal delay-200">
+                <h3 class="text-accent" style="margin-bottom: 18px;">Member Benefits</h3>
+                <ul class="check-list" style="display: inline-block;">
+                    <li><i class="fas fa-check"></i> Continuous Monthly Indian Meal Plan Rotations</li>
+                    <li><i class="fas fa-check"></i> Progressive Home or Gym Workout Upgrades</li>
+                    <li><i class="fas fa-check"></i> Priority Weekly Progress Check-ins</li>
+                    <li><i class="fas fa-check"></i> Daily WhatsApp Coaching Support</li>
+                    <li><i class="fas fa-check"></i> Travel &amp; Festival Meal Tweaks</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. VIDEO TESTIMONIALS SLIDER 2 -->
+    <section id="reviews">
+        <div class="container">
+            <h2 class="text-center text-bold uppercase reveal">More Member <span class="text-accent">Experiences</span></h2>
+            <p class="swipe-hint reveal delay-100">Swipe to Explore <i class="fas fa-arrow-right"></i></p>
+            
+            <div class="scroller-wrapper reveal delay-200" id="btmVideoWrapper">
+                <div class="scroller-track" id="btmVideoTrack"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. "YOUR NEXT 6 MONTHS" PROGRESSION TIMELINE + PRICING CARDS -->
+    <section id="pricing">
+        <div class="container">
+
+            <!-- COMPACT 3-STEP VISUAL ROADMAP -->
+            <div id="roadmap" class="roadmap-wrapper glass-card reveal">
+                <div class="roadmap-header">
+                    <span class="roadmap-eyebrow"><i class="fas fa-route"></i> Progression Roadmap</span>
+                    <h3 class="uppercase">Your Next <span class="text-accent">6 Months</span> With Us</h3>
+                    <p>Month 2 isn't a repeat of Month 1 — your coaching evolves with you at every stage.</p>
+                </div>
+
+                <div class="roadmap-steps">
+                    <div class="roadmap-step">
+                        <div class="step-badge">01</div>
+                        <div>
+                            <div class="step-phase">Months 2 – 3</div>
+                            <h4>Strength &amp; Metabolic Upgrade</h4>
+                            <p>We increase workout intensity and introduce refreshed Indian meal varieties so your body never hits a plateau.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-step">
+                        <div class="step-badge">02</div>
+                        <div>
+                            <div class="step-phase">Months 4 – 5</div>
+                            <h4>Real-Life Flexibility &amp; Rhythm</h4>
+                            <p>Master portion balance during weddings, festivals, and work travel with tailored adjustments from Coach Manpreet.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-step">
+                        <div class="step-badge">03</div>
+                        <div>
+                            <div class="step-phase">Month 6 &amp; Beyond</div>
+                            <h4>Sustainable Lifestyle Mastery</h4>
+                            <p>Healthy eating and consistent training become automatic habits you can maintain effortlessly long-term.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRICING HEADER -->
+            <h2 class="text-center text-bold uppercase reveal">Choose Your <span class="text-accent">Renewal Plan</span></h2>
+            <p class="text-center text-muted reveal delay-100" style="font-size: 0.88rem; margin-top: 8px;">Your new validity begins the exact day your current plan expires.</p>
+
+            <!-- 3 MAIN PACKAGE CARDS -->
+            <div class="plans-grid reveal delay-200">
+
+                <!-- QUARTERLY (90 DAYS) -->
+                <div class="plan-card glass-card">
+                    <div>
+                        <div class="plan-header">
+                            <div class="plan-duration">90 Days • 3 Months Coaching</div>
+                            <h3 class="plan-name">Quarterly Plan</h3>
+                            <div class="price-row">
+                                <span class="price-old">₹3,537</span>
+                                <span class="price-current">₹2,999</span>
+                            </div>
+                            <div class="price-breakdown">Just <strong>₹999 / month</strong></div>
+                            <span class="save-pill">Save ₹538</span>
+                            <div class="daily-spend-note">
+                                <span class="notif-dot"></span>
+                                <span>That's only <strong>₹33/day</strong> — less than a cup of chai &amp; snack</span>
+                            </div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check-circle"></i> 90 Days Full Coaching Access</li>
+                            <li><i class="fas fa-check-circle"></i> Updated Monthly Indian Meal Plans</li>
+                            <li><i class="fas fa-check-circle"></i> Progressive Home / Gym Workouts</li>
+                            <li><i class="fas fa-check-circle"></i> Weekly Progress Check-ins</li>
+                            <li><i class="fas fa-check-circle"></i> Daily WhatsApp Coaching Support</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <a href="https://superprofile.bio/vp/Y8BVRejQ" class="btn-plan outline cta-track">Renew Quarterly</a>
+                        
+                        <div class="upi-trust-strip">
+                            <div class="upi-icons-row">
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.5c-.2 1.2-1 2.3-2 3v2.5h3.2c1.9-1.7 3.1-4.3 3.1-7.3z" fill="#4285F4"/><path d="M12 22c2.8 0 5.1-.9 6.8-2.5l-3.2-2.5c-.9.6-2.1 1-3.6 1-2.8 0-5.1-1.9-5.9-4.4H2.8v2.6C4.5 19.6 8 22 12 22z" fill="#34A853"/><path d="M6.1 13.6c-.2-.6-.4-1.3-.4-2s.2-1.4.4-2V7H2.8C2.1 8.4 1.7 10 1.7 11.6s.4 3.2 1.1 4.6l3.3-2.6z" fill="#FBBC05"/><path d="M12 5.3c1.5 0 2.9.5 4 1.5l3-3C17.1 2.1 14.8 1.2 12 1.2 8 1.2 4.5 3.6 2.8 7l3.3 2.6c.8-2.5 3.1-4.3 5.9-4.3z" fill="#EA4335"/></svg>
+                                    GPay
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#5F259F"/><path d="M14.8 8.2H9.6v1.7h2.1v5.9h1.9V9.9h1.2V8.2z" fill="#fff"/></svg>
+                                    PhonePe
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="4" fill="#00BAF2"/><path d="M6 12h4m4 0h4" stroke="#002970" stroke-width="2.4" stroke-linecap="round"/></svg>
+                                    Paytm
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 18l5-12 3 6-8 6z" fill="#FF7722"/><path d="M11 18l5-12 3 6-8 6z" fill="#138808"/></svg>
+                                    UPI
+                                </span>
+                            </div>
+                            <p class="checkout-note"><i class="fas fa-lock"></i> Instant UPI &amp; Card Checkout via Superprofile</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HALF-YEARLY (180 DAYS — MOST POPULAR) -->
+                <div class="plan-card glass-card popular">
+                    <div class="plan-ribbon"><i class="fas fa-fire"></i> Most Popular</div>
+                    <div>
+                        <div class="plan-header">
+                            <div class="plan-duration">180 Days • 6 Months Coaching</div>
+                            <h3 class="plan-name">Half-Yearly Plan</h3>
+                            <div class="price-row">
+                                <span class="price-old">₹7,074</span>
+                                <span class="price-current">₹5,499</span>
+                            </div>
+                            <div class="price-breakdown">Just <strong>₹916 / month</strong></div>
+                            <span class="save-pill">Save ₹1,575</span>
+                            <div class="daily-spend-note">
+                                <span class="notif-dot"></span>
+                                <span>That's only <strong>₹30/day</strong> — less than a daily cold drink</span>
+                            </div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check-circle"></i> 180 Days Full Coaching Access</li>
+                            <li><i class="fas fa-check-circle"></i> Seasonal Indian Meal Rotations</li>
+                            <li><i class="fas fa-check-circle"></i> Progressive Home / Gym Workouts</li>
+                            <li><i class="fas fa-check-circle"></i> Priority Weekly Progress Reviews</li>
+                            <li><i class="fas fa-check-circle"></i> Daily WhatsApp Coaching Support</li>
+                            <li><i class="fas fa-check-circle"></i> Travel &amp; Festival Meal Adjustments</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <a href="https://superprofile.bio/vp/Y8BVRejQ" class="btn-plan primary cta-track">Renew Half-Yearly</a>
+                        
+                        <div class="upi-trust-strip">
+                            <div class="upi-icons-row">
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.5c-.2 1.2-1 2.3-2 3v2.5h3.2c1.9-1.7 3.1-4.3 3.1-7.3z" fill="#4285F4"/><path d="M12 22c2.8 0 5.1-.9 6.8-2.5l-3.2-2.5c-.9.6-2.1 1-3.6 1-2.8 0-5.1-1.9-5.9-4.4H2.8v2.6C4.5 19.6 8 22 12 22z" fill="#34A853"/><path d="M6.1 13.6c-.2-.6-.4-1.3-.4-2s.2-1.4.4-2V7H2.8C2.1 8.4 1.7 10 1.7 11.6s.4 3.2 1.1 4.6l3.3-2.6z" fill="#FBBC05"/><path d="M12 5.3c1.5 0 2.9.5 4 1.5l3-3C17.1 2.1 14.8 1.2 12 1.2 8 1.2 4.5 3.6 2.8 7l3.3 2.6c.8-2.5 3.1-4.3 5.9-4.3z" fill="#EA4335"/></svg>
+                                    GPay
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#5F259F"/><path d="M14.8 8.2H9.6v1.7h2.1v5.9h1.9V9.9h1.2V8.2z" fill="#fff"/></svg>
+                                    PhonePe
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="4" fill="#00BAF2"/><path d="M6 12h4m4 0h4" stroke="#002970" stroke-width="2.4" stroke-linecap="round"/></svg>
+                                    Paytm
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 18l5-12 3 6-8 6z" fill="#FF7722"/><path d="M11 18l5-12 3 6-8 6z" fill="#138808"/></svg>
+                                    UPI
+                                </span>
+                            </div>
+                            <p class="checkout-note"><i class="fas fa-lock"></i> Instant UPI &amp; Card Checkout via Superprofile</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YEARLY (365 DAYS — BEST VALUE) -->
+                <div class="plan-card glass-card vip">
+                    <div class="plan-ribbon"><i class="fas fa-star"></i> Best Value</div>
+                    <div>
+                        <div class="plan-header">
+                            <div class="plan-duration">365 Days • 12 Months Coaching</div>
+                            <h3 class="plan-name">Yearly Plan</h3>
+                            <div class="price-row">
+                                <span class="price-old">₹14,148</span>
+                                <span class="price-current">₹9,999</span>
+                            </div>
+                            <div class="price-breakdown">Just <strong>₹833 / month</strong></div>
+                            <span class="save-pill">Save ₹4,149</span>
+                            <div class="daily-spend-note">
+                                <span class="notif-dot"></span>
+                                <span>That's only <strong>₹27/day</strong> — your lowest daily coaching rate</span>
+                            </div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check-circle"></i> 365 Days Full Coaching Access</li>
+                            <li><i class="fas fa-check-circle"></i> Year-Round Custom Indian Meal Plans</li>
+                            <li><i class="fas fa-check-circle"></i> Complete Strength &amp; Lifestyle Progression</li>
+                            <li><i class="fas fa-check-circle"></i> Priority 1-on-1 Check-in Support</li>
+                            <li><i class="fas fa-check-circle"></i> Daily WhatsApp Coaching Support</li>
+                            <li><i class="fas fa-check-circle"></i> 1-Year Rate Lock Protection</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <a href="https://superprofile.bio/vp/vaE-uRQW" class="btn-plan gold cta-track">Renew Yearly</a>
+                        
+                        <div class="upi-trust-strip">
+                            <div class="upi-icons-row">
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.5c-.2 1.2-1 2.3-2 3v2.5h3.2c1.9-1.7 3.1-4.3 3.1-7.3z" fill="#4285F4"/><path d="M12 22c2.8 0 5.1-.9 6.8-2.5l-3.2-2.5c-.9.6-2.1 1-3.6 1-2.8 0-5.1-1.9-5.9-4.4H2.8v2.6C4.5 19.6 8 22 12 22z" fill="#34A853"/><path d="M6.1 13.6c-.2-.6-.4-1.3-.4-2s.2-1.4.4-2V7H2.8C2.1 8.4 1.7 10 1.7 11.6s.4 3.2 1.1 4.6l3.3-2.6z" fill="#FBBC05"/><path d="M12 5.3c1.5 0 2.9.5 4 1.5l3-3C17.1 2.1 14.8 1.2 12 1.2 8 1.2 4.5 3.6 2.8 7l3.3 2.6c.8-2.5 3.1-4.3 5.9-4.3z" fill="#EA4335"/></svg>
+                                    GPay
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#5F259F"/><path d="M14.8 8.2H9.6v1.7h2.1v5.9h1.9V9.9h1.2V8.2z" fill="#fff"/></svg>
+                                    PhonePe
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="4" fill="#00BAF2"/><path d="M6 12h4m4 0h4" stroke="#002970" stroke-width="2.4" stroke-linecap="round"/></svg>
+                                    Paytm
+                                </span>
+                                <span class="pay-pill">
+                                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 18l5-12 3 6-8 6z" fill="#FF7722"/><path d="M11 18l5-12 3 6-8 6z" fill="#138808"/></svg>
+                                    UPI
+                                </span>
+                            </div>
+                            <p class="checkout-note"><i class="fas fa-lock"></i> Instant UPI &amp; Card Checkout via Superprofile</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- SUBTLE 30-DAY MONTHLY FALLBACK BAR -->
+            <div class="monthly-fallback glass-card reveal delay-200">
+                <p class="monthly-fallback-text">Prefer to go month-to-month? Continue with a <strong>30-Day Monthly Renewal</strong> at ₹1,179 (~₹39/day).</p>
+                <a href="https://superprofile.bio/vp/fit1179ind" class="btn-monthly-link cta-track">
+                    Renew 30 Days <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. INSIDE OUR WHATSAPP COMMUNITY (SCREENSHOTS) -->
+    <section id="proof">
+        <div class="container">
+            <h2 class="text-center text-bold uppercase reveal">Inside Our <span class="text-accent">WhatsApp Community</span></h2>
+            <p class="text-center text-muted reveal delay-100" style="font-size: 0.85rem; margin-top: 6px;">Real check-ins, daily support, and member progress</p>
+            <div class="masonry reveal delay-200">
+                <div class="masonry-item"><img src="ss1.png" alt="Community Feedback 1" loading="lazy"></div>
+                <div class="masonry-item"><img src="ss2.png" alt="Community Feedback 2" loading="lazy"></div>
+                <div class="masonry-item"><img src="ss3.png" alt="Community Feedback 3" loading="lazy"></div>
+                <div class="masonry-item"><img src="ss4.png" alt="Community Feedback 4" loading="lazy"></div>
+            </div>
+            <div class="section-cta reveal delay-200">
+                <a href="#pricing" class="btn-primary">Choose Renewal Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. RENEWAL FAQ -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="text-center text-bold uppercase reveal">Renewal <span class="text-accent">Questions</span></h2>
+            
+            <div class="faq-list reveal delay-100">
+                <div class="faq-item glass-card">
+                    <button class="faq-question" type="button">
+                        <span>When does my renewed plan start?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Your new 90-Day, 180-Day, 365-Day, or 30-Day period starts automatically the day after your current active membership ends—so you never lose remaining days.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question" type="button">
+                        <span>Do I have to fill out the onboarding form again?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. Once your renewal is complete, just drop your payment confirmation on WhatsApp and Coach Manpreet will extend your validity and update your next phase directly.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question" type="button">
+                        <span>Will my diet and workouts change every month?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. Based on your weekly check-ins, we refresh your home-cooked Indian meal plan and progressively adjust your home or gym workouts so you keep moving forward.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question" type="button">
+                        <span>What if I travel or have family events during a longer plan?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Simply message us on WhatsApp ahead of time—we provide practical travel-friendly routines and meal tweaks so you stay on track without stress.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question" type="button">
+                        <span>Who do I contact if I need help with my renewal?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Message us directly on your coaching WhatsApp chat or email <a href="mailto:Contact@fitwithmanpreett.in">Contact@fitwithmanpreett.in</a> for quick support.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-cta reveal delay-200">
+                <a href="#pricing" class="btn-primary">Choose Your Renewal Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. PREMIUM FOOTER -->
+    <footer>
+        <div class="container">
+            <p class="uppercase text-bold text-accent">Fit with Manpreet</p>
+
+            <p class="footer-disclaimer">
+                <strong>Disclaimer:</strong> Individual fitness results vary based on consistency, effort, lifestyle, and individual body factors. Member reviews and stories reflect personal experiences and are not a guarantee of specific outcomes. This program provides general fitness and lifestyle coaching and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified physician before starting any new exercise or nutrition routine.
+            </p>
+
+            <p class="footer-meta-note">
+                This website is not a part of the Facebook™ website or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of Meta Platforms, Inc.
+            </p>
+
+            <div class="footer-links">
+                <a href="https://www.fitwithmanpreett.in/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+                <a href="https://www.fitwithmanpreett.in/terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+                <a href="https://www.fitwithmanpreett.in/refund-policy" target="_blank" rel="noopener">Refund Policy</a>
+                <a href="https://www.fitwithmanpreett.in/disclaimer" target="_blank" rel="noopener">Disclaimer</a>
+            </div>
+
+            <div class="footer-contact">
+                Support: <a href="mailto:Contact@fitwithmanpreett.in">Contact@fitwithmanpreett.in</a>
+            </div>
+
+            <p style="margin-top: 14px; color: #555; font-size: 0.76rem;">&copy; 2026 Fit with Manpreet. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- CLEAN STICKY CTA -->
+    <div class="sticky-cta" id="stickyCta">
+        <a href="#pricing" class="btn-primary">
+            Choose Renewal Plan
+        </a>
+        <div class="cta-info">
+            <span class="cta-guarantee" style="font-size: 0.65rem;">
+                <i class="fas fa-calendar-check"></i> Quarterly • Half-Yearly • Yearly
+            </span>
+        </div>
+    </div>
+
+    <script>
+        // 1. Meta Pixel InitiateCheckout Tracking on Package Buttons
+        document.querySelectorAll('.cta-track').forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (typeof fbq === 'function') {
+                    fbq('track', 'InitiateCheckout');
+                }
+            });
+        });
+
+        // 2. Scroll Reveal & Sticky CTA (Hides sticky CTA when user is viewing #pricing)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        const stickyCta = document.getElementById('stickyCta');
+        const hero = document.getElementById('hero');
+        const pricing = document.getElementById('pricing');
+        window.addEventListener('scroll', () => {
+            const pastHero = window.scrollY > hero.offsetHeight;
+            const pricingRect = pricing.getBoundingClientRect();
+            const inPricing = pricingRect.top < window.innerHeight && pricingRect.bottom > 0;
+            stickyCta.style.display = (pastHero && !inPricing) ? 'flex' : 'none';
+        });
+
+        // 3. Video Testimonial Sliders (ssv1 - ssv9)
+        let topVidHTML = '';
+        for (let i = 1; i <= 5; i++) {
+            topVidHTML += `
+            <div class="testimonial-vid">
+                <div class="video-container">
+                    <video id="top-vid-${i}" src="ssv${i}.mp4" muted loop playsinline autoplay></video>
+                    <button class="vid-btn" aria-label="Toggle sound" onclick="muteVid('top-vid-${i}', this)"><i class="fas fa-volume-mute"></i></button>
+                </div>
+            </div>`;
+        }
+        document.getElementById('topVideoTrack').innerHTML = topVidHTML + topVidHTML;
+
+        let btmVidHTML = '';
+        for (let i = 6; i <= 9; i++) {
+            btmVidHTML += `
+            <div class="testimonial-vid">
+                <div class="video-container">
+                    <video id="btm-vid-${i}" src="ssv${i}.mp4" muted loop playsinline autoplay></video>
+                    <button class="vid-btn" aria-label="Toggle sound" onclick="muteVid('btm-vid-${i}', this)"><i class="fas fa-volume-mute"></i></button>
+                </div>
+            </div>`;
+        }
+        document.getElementById('btmVideoTrack').innerHTML = btmVidHTML + btmVidHTML;
+
+        class Marquee {
+            constructor(wrapperId, trackId, speed) {
+                this.wrapper = document.getElementById(wrapperId);
+                this.track = document.getElementById(trackId);
+                this.scrollPos = 0;
+                this.speed = speed;
+                this.isHovered = false;
+                this.isTouching = false;
+                this.originalWidth = 0;
+
+                this.wrapper.addEventListener('mouseenter', () => this.isHovered = true);
+                this.wrapper.addEventListener('mouseleave', () => this.isHovered = false);
+                this.wrapper.addEventListener('touchstart', () => this.isTouching = true);
+                this.wrapper.addEventListener('touchend', () => setTimeout(() => this.isTouching = false, 1000));
+                
+                setTimeout(() => { this.originalWidth = this.track.scrollWidth / 2; }, 1000);
+                window.addEventListener('load', () => { this.originalWidth = this.track.scrollWidth / 2; });
+                
+                this.animate();
+            }
+
+            animate() {
+                if (!this.isHovered && !this.isTouching) {
+                    this.scrollPos += this.speed;
+                    if (this.scrollPos >= this.originalWidth) this.scrollPos = 0;
+                    this.wrapper.scrollLeft = this.scrollPos;
+                } else {
+                    this.scrollPos = this.wrapper.scrollLeft;
+                }
+                requestAnimationFrame(() => this.animate());
+            }
+        }
+
+        new Marquee('topVideoWrapper', 'topVideoTrack', 0.5);
+        new Marquee('btmVideoWrapper', 'btmVideoTrack', 0.5);
+
+        function muteVid(vidId, btn) {
+            const v = document.getElementById(vidId);
+            v.muted = !v.muted;
+            btn.innerHTML = v.muted ? '<i class="fas fa-volume-mute"></i>' : '<i class="fas fa-volume-up"></i>';
+        }
+
+        // 4. FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        // 5. Floating Particles Background
+        const canvas = document.getElementById("particles-js");
+        const ctx = canvas.getContext("2d");
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        let particles = [];
+        for (let i = 0; i < 30; i++) {
+            particles.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                vx: (Math.random() - 0.5) * 0.45,
+                vy: (Math.random() - 0.5) * 0.45,
+                size: Math.random() * 2
+            });
+        }
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > canvas.width) p.x = Math.random() * canvas.width;
+                if (p.y < 0 || p.y > canvas.height) p.y = Math.random() * canvas.height;
+                ctx.fillStyle = 'rgba(0,255,106,0.3)';
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+    </script>
+</body>
+</html>
